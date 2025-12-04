@@ -31,5 +31,4 @@ import { useDroppable } from '@dnd-kit/core';
     </div>
   );
 };
-
 export default TaskColumn;
